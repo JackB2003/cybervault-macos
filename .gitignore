@@ -1,0 +1,5 @@
+.build/
+CyberVault.app/
+.DS_Store
+*.cvvault
+*.csv
